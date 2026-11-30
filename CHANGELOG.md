@@ -7,6 +7,13 @@
 * update version script and dependencies for changelog generation ([ef44594](https://github.com/bocklabs/searxng-mcp-bridge/commit/ef44594eaef4f871ce871598b1adde2882130f0d))
 * update version script and dependencies for changelog generation ([efd226b](https://github.com/bocklabs/searxng-mcp-bridge/commit/efd226b4c60888ba721be4c6606e1dd9c3c1d59d))
 
+## [0.12.27](https://github.com/bocklabs/searxng-mcp-bridge/compare/v0.12.26...v0.12.27) (2026-11-30)
+
+
+### Miscellaneous Chores
+
+* **deps:** update all non-major dependencies ([#68](https://github.com/bocklabs/searxng-mcp-bridge/issues/68)) ([3e17e29](https://github.com/bocklabs/searxng-mcp-bridge/commit/3e17e298d8180b15bc3498df42a4d8a28066e1e5))
+
 ## [0.12.26](https://github.com/bocklabs/searxng-mcp-bridge/compare/v0.12.25...v0.12.26) (2026-11-24)
 
 

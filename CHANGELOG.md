@@ -7,6 +7,13 @@
 * update version script and dependencies for changelog generation ([ef44594](https://github.com/bocklabs/searxng-mcp-bridge/commit/ef44594eaef4f871ce871598b1adde2882130f0d))
 * update version script and dependencies for changelog generation ([efd226b](https://github.com/bocklabs/searxng-mcp-bridge/commit/efd226b4c60888ba721be4c6606e1dd9c3c1d59d))
 
+## [0.12.29](https://github.com/bocklabs/searxng-mcp-bridge/compare/v0.12.28...v0.12.29) (2026-12-07)
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency axios to v1.22.0 ([#72](https://github.com/bocklabs/searxng-mcp-bridge/issues/72)) ([400daf3](https://github.com/bocklabs/searxng-mcp-bridge/commit/400daf3a6abf15e4203fdc2fd372ad532bf74a57))
+
 ## [0.12.28](https://github.com/bocklabs/searxng-mcp-bridge/compare/v0.12.27...v0.12.28) (2026-12-01)
 
 

@@ -1,6 +1,6 @@
 {
   "name": "@bocklabs/searxng-mcp-bridge",
-  "version": "0.12.32",
+  "version": "0.12.33",
   "description": "MCP Server for SearxNG Bridge",
   "private": false,
   "publishConfig": {
